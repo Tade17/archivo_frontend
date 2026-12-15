@@ -1,5 +1,17 @@
 # Archivo municipal: interfaz web
 
+> **Proyecto de prácticas preprofesionales** · Municipalidad Distrital de San José (Lambayeque, Perú) · Ago.–Nov. 2026 · Equipo de 4 · Backend y OCR: [archivo_backend](https://github.com/Tade17/archivo_backend)
+
+**Sistema de Búsqueda y Gestión del Archivo Municipal.** Interfaz web para registrar y consultar expedientes, subir documentos escaneados, buscar dentro de su texto y controlar préstamos. El área de TI de la municipalidad validó el sistema.
+
+**Stack:** Angular · TypeScript · Tailwind CSS · autenticación JWT con interceptor · consumo de la API REST de Spring Boot
+
+**Mi aporte:** integración del frontend con la API (autenticación, paginación, carga de documentos), pantallas de búsqueda con filtros, visor de documentos con búsqueda dentro del texto, resaltado y navegación entre coincidencias, y alineación de las pantallas con los mockups validados.
+
+---
+
+## Guía de instalación local
+
 Interfaz Angular para consultar expedientes, subir PDF e imágenes y seguir el reconocimiento automático de texto. El OCR se ejecuta en el backend, no en el navegador.
 
 ## Requisitos
