@@ -8,6 +8,16 @@
 
 **Mi aporte:** integración del frontend con la API (autenticación, paginación, carga de documentos), pantallas de búsqueda con filtros, visor de documentos con búsqueda dentro del texto, resaltado y navegación entre coincidencias, y alineación de las pantallas con los mockups validados.
 
+### Capturas
+
+**Búsqueda dentro de un documento escaneado:** el OCR vuelve buscable el PDF y el visor resalta las coincidencias.
+
+![Documento digitalizado con búsqueda y resaltado de coincidencias](docs/archivo-ocr-busqueda.jpg)
+
+| Inicio de sesión | Archivadores y folders |
+|---|---|
+| ![Pantalla de inicio de sesión](docs/archivo-login.jpg) | ![Lista de archivadores con ubicación y estado](docs/archivo-archivadores.jpg) |
+
 ---
 
 ## Guía de instalación local
